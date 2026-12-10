@@ -11,7 +11,7 @@ writer's own future self about one crypto lesson worth remembering.
 
 `main.py` (Python 3.13, standard library only) writes the letter to
 `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR` (default
-`/output`). The letter is 468 characters: one specific moment — a 2 a.m.
+`/output`). The letter is 488 characters: one specific moment — a 2 a.m.
 panic sale — what it cost, and what the writer now does differently.
 
 ## Run it
